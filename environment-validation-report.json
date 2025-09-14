@@ -1,0 +1,64 @@
+{
+  "timestamp": "2025-09-14T12:04:51.076Z",
+  "summary": {
+    "validations": 8,
+    "warnings": 0,
+    "errors": 2,
+    "overallStatus": "FAIL"
+  },
+  "validationResults": [
+    {
+      "type": "production-env",
+      "status": "validated",
+      "details": "Checked 16 environment variables"
+    },
+    {
+      "type": "staging-env",
+      "status": "validated",
+      "details": "Checked 11 staging environment variables"
+    },
+    {
+      "type": "development-env",
+      "status": "validated",
+      "details": "Checked 20 development environment variables"
+    },
+    {
+      "type": "docker-config",
+      "status": "validated",
+      "details": "Docker Compose configuration checked"
+    },
+    {
+      "type": "docker-config",
+      "status": "validated",
+      "details": "frontend Dockerfile validated"
+    },
+    {
+      "type": "docker-config",
+      "status": "validated",
+      "details": "backend Dockerfile validated"
+    },
+    {
+      "type": "security-settings",
+      "status": "validated",
+      "details": "Next.js security configuration checked"
+    },
+    {
+      "type": "performance-settings",
+      "status": "validated",
+      "details": "Performance configuration checked"
+    }
+  ],
+  "warnings": [],
+  "errors": [
+    {
+      "type": "production-env",
+      "severity": "error",
+      "message": "SECRET_KEY contains placeholder value - must be changed for production"
+    },
+    {
+      "type": "production-env",
+      "severity": "error",
+      "message": "JWT_SECRET contains placeholder value - must be changed for production"
+    }
+  ]
+}

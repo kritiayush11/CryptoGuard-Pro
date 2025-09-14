@@ -1,0 +1,54 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  - 'alert_rules.yml'
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+            - alertmanager:9093
+
+scrape_configs:
+  # Prometheus itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Node Exporter for system metrics
+  - job_name: 'node-exporter'
+    static_configs:
+      - targets: ['node-exporter:9100']
+
+  # cAdvisor for container metrics
+  - job_name: 'cadvisor'
+    static_configs:
+      - targets: ['cadvisor:8080']
+
+  # CryptoGuard Frontend
+  - job_name: 'cryptoguard-frontend'
+    static_configs:
+      - targets: ['cryptoguard-frontend:3000']
+    metrics_path: '/api/metrics'
+    scrape_interval: 30s
+
+  # CryptoGuard Backend
+  - job_name: 'cryptoguard-backend'
+    static_configs:
+      - targets: ['cryptoguard-backend:8000']
+    metrics_path: '/metrics'
+    scrape_interval: 30s
+
+  # Redis metrics
+  - job_name: 'redis'
+    static_configs:
+      - targets: ['redis:6379']
+
+  # Custom application metrics
+  - job_name: 'cryptoguard-custom'
+    static_configs:
+      - targets: ['cryptoguard-backend:8000']
+    metrics_path: '/api/custom-metrics'
+    scrape_interval: 60s

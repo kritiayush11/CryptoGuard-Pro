@@ -1,0 +1,333 @@
+{
+  "timestamp": "2025-09-14T12:04:09.505Z",
+  "optimizations": [
+    {
+      "type": "image-optimization",
+      "description": "Found 0 images for potential optimization",
+      "details": []
+    },
+    {
+      "type": "component-optimization",
+      "description": "Found 0 large components for lazy loading",
+      "details": []
+    },
+    {
+      "type": "import-optimization",
+      "description": "Import analysis completed",
+      "details": [
+        {
+          "file": "/src/app/education/cryptanalysis/page.tsx",
+          "line": 8,
+          "current": "import { Shield, AlertTriangle, Calculator, Search, Target, Lock, Clock, Eye } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/app/education/tutorials/page.tsx",
+          "line": 9,
+          "current": "import { BookOpen, Clock, Users, Star, Trophy } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/app/education/visualizations/page.tsx",
+          "line": 7,
+          "current": "import { Play, Eye, BarChart3, Zap, Calculator, Hash, Users, Key } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/InteractiveElementRenderer.tsx",
+          "line": 10,
+          "current": "import { Key, Hash, Shield, CheckCircle, Copy, RefreshCw, Eye, EyeOff } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/QuizRenderer.tsx",
+          "line": 9,
+          "current": "import { CheckCircle, XCircle, HelpCircle, Trophy, Target } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/BruteForceCalculator.tsx",
+          "line": 16,
+          "current": "import { Calculator, Clock, Cpu, Zap, AlertTriangle } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/FrequencyAnalyzer.tsx",
+          "line": 10,
+          "current": "import { Info, Download, RotateCcw } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/HashCollisionFinder.tsx",
+          "line": 17,
+          "current": "import { Lock, Play, Square, RotateCcw, AlertTriangle, CheckCircle, Hash } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/PaddingOracleDemo.tsx",
+          "line": 11,
+          "current": "import { Target, Play, RotateCcw, Shield, AlertTriangle, CheckCircle, XCircle } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+          "line": 28,
+          "current": "import { Clock, Play, RotateCcw, Shield, AlertTriangle, TrendingUp } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/cryptanalysis/WeakKeyDetector.tsx",
+          "line": 17,
+          "current": "import { Shield, AlertTriangle, CheckCircle, XCircle, Eye, RotateCcw } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/visualizations/AESVisualization.tsx",
+          "line": 8,
+          "current": "import { Play, Pause, RotateCcw, ChevronRight, ChevronLeft } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/visualizations/BlockCipherModesVisualization.tsx",
+          "line": 9,
+          "current": "import { Play, Pause, RotateCcw, Eye, EyeOff, AlertTriangle, Shield } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/visualizations/ECCVisualization.tsx",
+          "line": 8,
+          "current": "import { Play, Pause, RotateCcw, Plus, X, Eye } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/visualizations/HashAvalancheVisualization.tsx",
+          "line": 9,
+          "current": "import { Hash, Zap, RotateCcw, Eye } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/education/visualizations/RSAVisualization.tsx",
+          "line": 7,
+          "current": "import { Play, Pause, RotateCcw, ChevronRight, ChevronLeft, Calculator } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyCard.tsx",
+          "line": 4,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyDashboard.tsx",
+          "line": 4,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyGenerationForm.tsx",
+          "line": 4,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyImportForm.tsx",
+          "line": 4,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyLifecycleManager.tsx",
+          "line": 4,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyList.tsx",
+          "line": 4,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/keys/KeyStats.tsx",
+          "line": 4,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/layout/app-layout.tsx",
+          "line": 4,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/layout/header.tsx",
+          "line": 3,
+          "current": "import { Menu, Shield, Sun, Moon, Settings, User } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/layout/header.tsx",
+          "line": 4,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/layout/mobile-nav.tsx",
+          "line": 6,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/layout/sidebar.tsx",
+          "line": 6,
+          "current": "import { motion } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/accessible-error-message.tsx",
+          "line": 4,
+          "current": "import { AlertCircle, AlertTriangle, Info, CheckCircle } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/contextual-help.tsx",
+          "line": 4,
+          "current": "import { HelpCircle, X, ChevronRight, Book, Lightbulb, AlertTriangle } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/documentation-search.tsx",
+          "line": 4,
+          "current": "import { Search, Book, HelpCircle, FileText, AlertCircle, X } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/error-boundary.tsx",
+          "line": 5,
+          "current": "import { AlertTriangle, RefreshCw, Home, Bug } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/font-scaling-controls.tsx",
+          "line": 6,
+          "current": "import { Minus, Plus, RotateCcw, Type } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/guided-tour.tsx",
+          "line": 4,
+          "current": "import { X, ChevronLeft, ChevronRight, Play, Square, RotateCcw } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/progressive-loader.tsx",
+          "line": 4,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/secure-form.tsx",
+          "line": 11,
+          "current": "import { motion, AnimatePresence } from 'framer-motion';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/select.tsx",
+          "line": 2,
+          "current": "import { ChevronDown } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        },
+        {
+          "file": "/src/components/ui/voice-navigation-controls.tsx",
+          "line": 11,
+          "current": "import { Mic, MicOff, Volume2, HelpCircle } from 'lucide-react';",
+          "suggestion": "Consider direct imports for better tree-shaking"
+        }
+      ]
+    },
+    {
+      "type": "service-worker",
+      "description": "Service worker configuration generated",
+      "details": {
+        "runtimeCaching": [
+          {
+            "urlPattern": {},
+            "handler": "CacheFirst",
+            "options": {
+              "cacheName": "google-fonts-cache",
+              "expiration": {
+                "maxEntries": 10,
+                "maxAgeSeconds": 31536000
+              }
+            }
+          },
+          {
+            "urlPattern": {},
+            "handler": "CacheFirst",
+            "options": {
+              "cacheName": "images-cache",
+              "expiration": {
+                "maxEntries": 100,
+                "maxAgeSeconds": 2592000
+              }
+            }
+          },
+          {
+            "urlPattern": {},
+            "handler": "NetworkFirst",
+            "options": {
+              "cacheName": "api-cache",
+              "expiration": {
+                "maxEntries": 50,
+                "maxAgeSeconds": 300
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "webpack-optimization",
+      "description": "Webpack optimization suggestions generated",
+      "details": {
+        "splitChunks": {
+          "chunks": "all",
+          "cacheGroups": {
+            "vendor": {
+              "test": {},
+              "name": "vendors",
+              "chunks": "all",
+              "priority": 10
+            },
+            "common": {
+              "name": "common",
+              "minChunks": 2,
+              "chunks": "all",
+              "priority": 5,
+              "reuseExistingChunk": true
+            }
+          }
+        },
+        "minimize": true,
+        "sideEffects": false
+      }
+    }
+  ],
+  "errors": [
+    {
+      "type": "bundle-analysis",
+      "error": "Command failed: npm run build\n ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.\n We detected multiple lockfiles and selected the directory of /Users/kritiayush/package-lock.json as the root directory.\n To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.\n   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.\n Detected additional lockfiles: \n   * /Users/kritiayush/Desktop/Kiro_project/package-lock.json\n\nFailed to compile.\n\n./src/components/education/cryptanalysis/HashCollisionFinder.tsx\nError:   \u001b[31mx\u001b[0m Expected ',', got '}'\n     ,-[\u001b[36;1;4m/Users/kritiayush/Desktop/Kiro_project/src/components/education/cryptanalysis/HashCollisionFinder.tsx\u001b[0m:125:1]\n \u001b[2m122\u001b[0m |     let result = '';\n \u001b[2m123\u001b[0m |     for (let i = 0; i < length; i++) {\n \u001b[2m124\u001b[0m |       result += chars.charAt(Math.floor(Math.random() // OK for educational/demo purposes * chars.length));\n \u001b[2m125\u001b[0m |     }\n     : \u001b[35;1m    ^\u001b[0m\n \u001b[2m126\u001b[0m |     return result;\n \u001b[2m127\u001b[0m |   };\n     `----\n\nCaused by:\n    Syntax Error\n\nImport trace for requested module:\n./src/components/education/cryptanalysis/HashCollisionFinder.tsx\n./src/app/education/cryptanalysis/page.tsx\n\n./src/components/education/cryptanalysis/PaddingOracleDemo.tsx\nError:   \u001b[31mx\u001b[0m Expected ',', got '}'\n    ,-[\u001b[36;1;4m/Users/kritiayush/Desktop/Kiro_project/src/components/education/cryptanalysis/PaddingOracleDemo.tsx\u001b[0m:43:1]\n \u001b[2m40\u001b[0m |     this.key = new Uint8Array(16);\n \u001b[2m41\u001b[0m |     for (let i = 0; i < 16; i++) {\n \u001b[2m42\u001b[0m |       this.key[i] = Math.floor(Math.random() // OK for educational/demo purposes * 256);\n \u001b[2m43\u001b[0m |     }\n    : \u001b[35;1m    ^\u001b[0m\n \u001b[2m44\u001b[0m |   }\n \u001b[2m45\u001b[0m | \n \u001b[2m46\u001b[0m |   // Simulate encryption (simplified for educational purposes)\n    `----\n\nCaused by:\n    Syntax Error\n\nImport trace for requested module:\n./src/components/education/cryptanalysis/PaddingOracleDemo.tsx\n./src/app/education/cryptanalysis/page.tsx\n\n./src/components/education/visualizations/DiffieHellmanVisualization.tsx\nError:   \u001b[31mx\u001b[0m Expected ',', got '}'\n     ,-[\u001b[36;1;4m/Users/kritiayush/Desktop/Kiro_project/src/components/education/visualizations/DiffieHellmanVisualization.tsx\u001b[0m:130:1]\n \u001b[2m127\u001b[0m | \n \u001b[2m128\u001b[0m |   const getRandomInRange = (min: number, max: number): number => {\n \u001b[2m129\u001b[0m |     return Math.floor(Math.random() // OK for educational/demo purposes * (max - min + 1)) + min;\n \u001b[2m130\u001b[0m |   };\n     : \u001b[35;1m  ^\u001b[0m\n \u001b[2m131\u001b[0m | \n \u001b[2m132\u001b[0m |   const getColorForActor = (actor: string): string => {\n \u001b[2m133\u001b[0m |     switch (actor) {\n     `----\n\nCaused by:\n    Syntax Error\n\nImport trace for requested module:\n./src/components/education/visualizations/DiffieHellmanVisualization.tsx\n./src/components/education/visualizations/index.ts\n./src/components/education/index.ts\n./src/app/education/visualizations/page.tsx\n\n./src/components/education/visualizations/HashAvalancheVisualization.tsx\nError:   \u001b[31mx\u001b[0m Expected ',', got 'setModifiedInput'\n     ,-[\u001b[36;1;4m/Users/kritiayush/Desktop/Kiro_project/src/components/education/visualizations/HashAvalancheVisualization.tsx\u001b[0m:138:1]\n \u001b[2m135\u001b[0m |     ];\n \u001b[2m136\u001b[0m | \n \u001b[2m137\u001b[0m |     const randomMod = modifications[Math.floor(Math.random() // OK for educational/demo purposes * modifications.length)];\n \u001b[2m138\u001b[0m |     setModifiedInput(randomMod());\n     : \u001b[35;1m    ^^^^^^^^^^^^^^^^\u001b[0m\n \u001b[2m139\u001b[0m |   };\n \u001b[2m140\u001b[0m | \n \u001b[2m141\u001b[0m |   const reset = () => {\n     `----\n\nCaused by:\n    Syntax Error\n\nImport trace for requested module:\n./src/components/education/visualizations/HashAvalancheVisualization.tsx\n./src/components/education/visualizations/index.ts\n./src/components/education/index.ts\n./src/app/education/visualizations/page.tsx\n\n./src/components/education/visualizations/RSAVisualization.tsx\nError:   \u001b[31mx\u001b[0m Expected ',', got '}'\n     ,-[\u001b[36;1;4m/Users/kritiayush/Desktop/Kiro_project/src/components/education/visualizations/RSAVisualization.tsx\u001b[0m:113:1]\n \u001b[2m110\u001b[0m |   const getRandomPrime = (exclude?: number): number => {\n \u001b[2m111\u001b[0m |     const availablePrimes = SMALL_PRIMES.filter((p) => p !== exclude);\n \u001b[2m112\u001b[0m |     return availablePrimes[Math.floor(Math.random() // OK for educational/demo purposes * availablePrimes.length)];\n \u001b[2m113\u001b[0m |   };\n     : \u001b[35;1m  ^\u001b[0m\n \u001b[2m114\u001b[0m | \n \u001b[2m115\u001b[0m |   const findValidE = (phi: number): number => {\n \u001b[2m116\u001b[0m |     for (let e = 3; e < phi; e += 2) {\n     `----\n\nCaused by:\n    Syntax Error\n\nImport trace for requested module:\n./src/components/education/visualizations/RSAVisualization.tsx\n./src/components/education/visualizations/index.ts\n./src/components/education/index.ts\n./src/app/education/visualizations/page.tsx\n\n\n> Build failed because of webpack errors\n"
+    }
+  ],
+  "summary": {
+    "totalOptimizations": 5,
+    "errorCount": 1,
+    "categories": [
+      "image-optimization",
+      "component-optimization",
+      "import-optimization",
+      "service-worker",
+      "webpack-optimization"
+    ]
+  }
+}

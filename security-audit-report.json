@@ -1,0 +1,1020 @@
+{
+  "summary": {
+    "total": 126,
+    "critical": 4,
+    "high": 1,
+    "medium": 78,
+    "low": 43,
+    "timestamp": "2025-09-14T11:44:59.814Z"
+  },
+  "findings": [
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/app/hash/page.tsx",
+      "line": 168,
+      "timestamp": "2025-09-14T11:44:59.724Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/app/network/communication/page.tsx",
+      "line": 201,
+      "timestamp": "2025-09-14T11:44:59.728Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/app/network/communication/page.tsx",
+      "line": 203,
+      "timestamp": "2025-09-14T11:44:59.728Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/app/network/communication/page.tsx",
+      "line": 216,
+      "timestamp": "2025-09-14T11:44:59.728Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/app/network/communication/page.tsx",
+      "line": 126,
+      "timestamp": "2025-09-14T11:44:59.729Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/app/network/monitoring/page.tsx",
+      "line": 133,
+      "timestamp": "2025-09-14T11:44:59.729Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/HashCollisionFinder.tsx",
+      "line": 124,
+      "timestamp": "2025-09-14T11:44:59.735Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/HashCollisionFinder.tsx",
+      "line": 146,
+      "timestamp": "2025-09-14T11:44:59.735Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/HashCollisionFinder.tsx",
+      "line": 217,
+      "timestamp": "2025-09-14T11:44:59.735Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/PaddingOracleDemo.tsx",
+      "line": 42,
+      "timestamp": "2025-09-14T11:44:59.736Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/PaddingOracleDemo.tsx",
+      "line": 54,
+      "timestamp": "2025-09-14T11:44:59.736Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 87,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 107,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 122,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 145,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 154,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/cryptanalysis/TimingAttackSimulator.tsx",
+      "line": 179,
+      "timestamp": "2025-09-14T11:44:59.737Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/visualizations/BlockCipherModesVisualization.tsx",
+      "line": 139,
+      "timestamp": "2025-09-14T11:44:59.738Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/visualizations/DiffieHellmanVisualization.tsx",
+      "line": 129,
+      "timestamp": "2025-09-14T11:44:59.739Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/visualizations/DiffieHellmanVisualization.tsx",
+      "line": 156,
+      "timestamp": "2025-09-14T11:44:59.739Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/visualizations/HashAvalancheVisualization.tsx",
+      "line": 137,
+      "timestamp": "2025-09-14T11:44:59.740Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/education/visualizations/RSAVisualization.tsx",
+      "line": 112,
+      "timestamp": "2025-09-14T11:44:59.740Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/components/encryption/EncryptionPlayground.tsx",
+      "line": 195,
+      "timestamp": "2025-09-14T11:44:59.741Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/components/encryption/EncryptionPlayground.tsx",
+      "line": 260,
+      "timestamp": "2025-09-14T11:44:59.741Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/components/encryption/WorkerDemo.tsx",
+      "line": 69,
+      "timestamp": "2025-09-14T11:44:59.744Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/components/keys/KeyCard.tsx",
+      "line": 107,
+      "timestamp": "2025-09-14T11:44:59.747Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/components/ui/accessible-error-message.tsx",
+      "line": 65,
+      "timestamp": "2025-09-14T11:44:59.756Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/components/ui/button.tsx",
+      "line": 133,
+      "timestamp": "2025-09-14T11:44:59.756Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 23,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 37,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 68,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 166,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 177,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 187,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 200,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 212,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 234,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/client.test.ts",
+      "line": 271,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/integration.test.ts",
+      "line": 204,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/__tests__/integration.test.ts",
+      "line": 215,
+      "timestamp": "2025-09-14T11:44:59.761Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/api/client.ts",
+      "line": 51,
+      "timestamp": "2025-09-14T11:44:59.762Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/api/websocket.ts",
+      "line": 328,
+      "timestamp": "2025-09-14T11:44:59.762Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/backup-manager.ts",
+      "line": 84,
+      "timestamp": "2025-09-14T11:44:59.764Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/backup-manager.ts",
+      "line": 590,
+      "timestamp": "2025-09-14T11:44:59.764Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/error-tracker.ts",
+      "line": 321,
+      "timestamp": "2025-09-14T11:44:59.765Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/error-tracker.ts",
+      "line": 328,
+      "timestamp": "2025-09-14T11:44:59.765Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/log-aggregator.ts",
+      "line": 234,
+      "timestamp": "2025-09-14T11:44:59.765Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/log-aggregator.ts",
+      "line": 241,
+      "timestamp": "2025-09-14T11:44:59.765Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/monitoring/real-time-monitor.ts",
+      "line": 103,
+      "timestamp": "2025-09-14T11:44:59.766Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/monitoring/real-time-monitor.ts",
+      "line": 117,
+      "timestamp": "2025-09-14T11:44:59.766Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/monitoring/real-time-monitor.ts",
+      "line": 161,
+      "timestamp": "2025-09-14T11:44:59.766Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/monitoring/real-time-monitor.ts",
+      "line": 492,
+      "timestamp": "2025-09-14T11:44:59.766Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/security/__tests__/csrf-protection.test.ts",
+      "line": 21,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/security/__tests__/csrf-protection.test.ts",
+      "line": 322,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "CODE_INJECTION",
+      "description": "eval() usage detected - potential code injection vulnerability",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 151,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "CODE_INJECTION",
+      "description": "eval() usage detected - potential code injection vulnerability",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 285,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "CODE_INJECTION",
+      "description": "eval() usage detected - potential code injection vulnerability",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 287,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 104,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 106,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/security/__tests__/input-sanitization.test.ts",
+      "line": 221,
+      "timestamp": "2025-09-14T11:44:59.767Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/security/input-sanitization.ts",
+      "line": 244,
+      "timestamp": "2025-09-14T11:44:59.768Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/security/security-init.ts",
+      "line": 48,
+      "timestamp": "2025-09-14T11:44:59.768Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/security/security-init.ts",
+      "line": 175,
+      "timestamp": "2025-09-14T11:44:59.768Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/security/security-init.ts",
+      "line": 304,
+      "timestamp": "2025-09-14T11:44:59.768Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/audit.service.ts",
+      "line": 157,
+      "timestamp": "2025-09-14T11:44:59.773Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/services/dashboard.service.ts",
+      "line": 363,
+      "timestamp": "2025-09-14T11:44:59.774Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/file.service.ts",
+      "line": 356,
+      "timestamp": "2025-09-14T11:44:59.774Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key-notification.service.ts",
+      "line": 458,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key-notification.service.ts",
+      "line": 462,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key-notification.service.ts",
+      "line": 466,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key.service.ts",
+      "line": 1261,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key.service.ts",
+      "line": 1278,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key.service.ts",
+      "line": 1282,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/key.service.ts",
+      "line": 1286,
+      "timestamp": "2025-09-14T11:44:59.775Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/security-monitor.service.ts",
+      "line": 129,
+      "timestamp": "2025-09-14T11:44:59.776Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/services/security-monitor.service.ts",
+      "line": 154,
+      "timestamp": "2025-09-14T11:44:59.776Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/services/security-monitor.service.ts",
+      "line": 636,
+      "timestamp": "2025-09-14T11:44:59.776Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/services/session.service.ts",
+      "line": 314,
+      "timestamp": "2025-09-14T11:44:59.777Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/testing/__tests__/performance.test.ts",
+      "line": 246,
+      "timestamp": "2025-09-14T11:44:59.777Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/testing/__tests__/performance.test.ts",
+      "line": 269,
+      "timestamp": "2025-09-14T11:44:59.777Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 171,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 173,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 175,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 183,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 185,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 77,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 82,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 101,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 117,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 137,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 151,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 163,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 169,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 181,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 192,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "src/lib/testing/msw-handlers.ts",
+      "line": 207,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/testing/test-utils.tsx",
+      "line": 137,
+      "timestamp": "2025-09-14T11:44:59.778Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/utils/__tests__/streaming.test.ts",
+      "line": 11,
+      "timestamp": "2025-09-14T11:44:59.779Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/utils/accessibility.ts",
+      "line": 250,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 99,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 106,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 117,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 133,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 204,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance-optimizer.ts",
+      "line": 209,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance.ts",
+      "line": 196,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance.ts",
+      "line": 205,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/utils/performance.ts",
+      "line": 253,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/utils/secure-random.ts",
+      "line": 12,
+      "timestamp": "2025-09-14T11:44:59.780Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/validation/__tests__/debug.test.ts",
+      "line": 18,
+      "timestamp": "2025-09-14T11:44:59.781Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/validation/__tests__/debug.test.ts",
+      "line": 21,
+      "timestamp": "2025-09-14T11:44:59.781Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/validation/__tests__/debug.test.ts",
+      "line": 36,
+      "timestamp": "2025-09-14T11:44:59.781Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/validation/__tests__/debug.test.ts",
+      "line": 39,
+      "timestamp": "2025-09-14T11:44:59.781Z"
+    },
+    {
+      "severity": "LOW",
+      "category": "INFORMATION_DISCLOSURE",
+      "description": "Console.log statement found - may leak sensitive information",
+      "file": "src/lib/validation/__tests__/minimal.test.ts",
+      "line": 18,
+      "timestamp": "2025-09-14T11:44:59.781Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/workers/__tests__/worker-pool.test.ts",
+      "line": 28,
+      "timestamp": "2025-09-14T11:44:59.782Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_RANDOMNESS",
+      "description": "Math.random() used - use crypto.getRandomValues() for security-sensitive operations",
+      "file": "src/lib/workers/__tests__/worker-pool.test.ts",
+      "line": 56,
+      "timestamp": "2025-09-14T11:44:59.782Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/app/core/config.py",
+      "line": 28,
+      "timestamp": "2025-09-14T11:44:59.795Z"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "CODE_INJECTION",
+      "description": "eval() usage detected - potential code injection vulnerability",
+      "file": "backend/app/services/crypto_service.py",
+      "line": 632,
+      "timestamp": "2025-09-14T11:44:59.798Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/debug_response.py",
+      "line": 13,
+      "timestamp": "2025-09-14T11:44:59.802Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/tests/conftest.py",
+      "line": 18,
+      "timestamp": "2025-09-14T11:44:59.804Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/tests/test_file_processing.py",
+      "line": 27,
+      "timestamp": "2025-09-14T11:44:59.809Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/tests/test_integration.py",
+      "line": 86,
+      "timestamp": "2025-09-14T11:44:59.809Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/tests/test_middleware.py",
+      "line": 191,
+      "timestamp": "2025-09-14T11:44:59.810Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "INSECURE_PROTOCOL",
+      "description": "HTTP URL found - should use HTTPS",
+      "file": "backend/tests/test_middleware.py",
+      "line": 212,
+      "timestamp": "2025-09-14T11:44:59.810Z"
+    },
+    {
+      "severity": "HIGH",
+      "category": "NO_HTTPS_ENFORCEMENT",
+      "description": "HTTPS enforcement not detected",
+      "file": "next.config.js",
+      "line": null,
+      "timestamp": "2025-09-14T11:44:59.814Z"
+    },
+    {
+      "severity": "MEDIUM",
+      "category": "WEAK_KEY_GENERATION",
+      "description": "Non-cryptographic random number generator used",
+      "file": "backend/app/services/crypto_service.py",
+      "line": null,
+      "timestamp": "2025-09-14T11:44:59.814Z"
+    }
+  ]
+}

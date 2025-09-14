@@ -1,0 +1,122 @@
+groups:
+  - name: cryptoguard_alerts
+    rules:
+      # High CPU usage
+      - alert: HighCPUUsage
+        expr: 100 - (avg by(instance) (irate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High CPU usage detected'
+          description: 'CPU usage is above 80% for more than 5 minutes on {{ $labels.instance }}'
+
+      # High memory usage
+      - alert: HighMemoryUsage
+        expr: (node_memory_MemTotal_bytes - node_memory_MemAvailable_bytes) / node_memory_MemTotal_bytes * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High memory usage detected'
+          description: 'Memory usage is above 85% for more than 5 minutes on {{ $labels.instance }}'
+
+      # Disk space low
+      - alert: DiskSpaceLow
+        expr: (node_filesystem_avail_bytes / node_filesystem_size_bytes) * 100 < 10
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: 'Disk space is running low'
+          description: 'Disk space is below 10% on {{ $labels.instance }} filesystem {{ $labels.mountpoint }}'
+
+      # Service down
+      - alert: ServiceDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: 'Service is down'
+          description: '{{ $labels.job }} service is down on {{ $labels.instance }}'
+
+      # High error rate
+      - alert: HighErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) / rate(http_requests_total[5m]) * 100 > 5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High error rate detected'
+          description: 'Error rate is above 5% for {{ $labels.job }} on {{ $labels.instance }}'
+
+      # Response time high
+      - alert: HighResponseTime
+        expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High response time detected'
+          description: '95th percentile response time is above 2 seconds for {{ $labels.job }}'
+
+      # Container restart
+      - alert: ContainerRestarted
+        expr: increase(container_start_time_seconds[1h]) > 0
+        for: 0m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Container restarted'
+          description: 'Container {{ $labels.name }} has restarted'
+
+      # SSL certificate expiring
+      - alert: SSLCertificateExpiring
+        expr: probe_ssl_earliest_cert_expiry - time() < 86400 * 30
+        for: 0m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'SSL certificate expiring soon'
+          description: 'SSL certificate for {{ $labels.instance }} expires in less than 30 days'
+
+      # Database connection issues
+      - alert: DatabaseConnectionHigh
+        expr: mysql_global_status_threads_connected / mysql_global_variables_max_connections * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High database connections'
+          description: 'Database connections are above 80% of maximum'
+
+      # Cryptographic operation failures
+      - alert: CryptoOperationFailures
+        expr: rate(crypto_operations_failed_total[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: 'Cryptographic operation failures detected'
+          description: 'Crypto operation failure rate is {{ $value }} per second'
+
+      # Security alerts
+      - alert: SecurityThreatDetected
+        expr: rate(security_threats_total[5m]) > 0
+        for: 0m
+        labels:
+          severity: critical
+        annotations:
+          summary: 'Security threat detected'
+          description: 'Security threat detected: {{ $labels.threat_type }}'
+
+      # Network anomaly
+      - alert: NetworkAnomalyDetected
+        expr: rate(network_anomalies_total[5m]) > 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Network anomaly detected'
+          description: 'Network anomaly detected: {{ $labels.anomaly_type }}'
