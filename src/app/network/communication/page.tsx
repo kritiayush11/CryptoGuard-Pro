@@ -76,6 +76,7 @@ interface VPNPhase {
   phase: string;
   description: string;
   status: 'pending' | 'active' | 'completed';
+  progress?: number;
   steps?: string[];
   result?: any;
   details?: any;
@@ -299,7 +300,7 @@ export default function CommunicationPage() {
       nonce: 'demo_nonce',
       algorithm: 'AES-GCM',
       timestamp: new Date(),
-      is_encrypted: true,
+      encrypted: true,
     };
 
     setMessages((prev) => [...prev, newMsg]);
@@ -330,11 +331,26 @@ export default function CommunicationPage() {
   };
 
   const runLocalKeyExchangeDemo = () => {
-    const steps = [
-      { step: 1, description: 'Generating key pair...', status: 'completed' },
-      { step: 2, description: 'Exchanging public keys...', status: 'completed' },
-      { step: 3, description: 'Computing shared secret...', status: 'completed' },
-      { step: 4, description: 'Key exchange complete!', status: 'completed' },
+    const steps: KeyExchangeStep[] = [
+      {
+        step: 1,
+        title: 'Key Generation',
+        description: 'Generating key pair...',
+        status: 'completed',
+      },
+      {
+        step: 2,
+        title: 'Key Exchange',
+        description: 'Exchanging public keys...',
+        status: 'completed',
+      },
+      {
+        step: 3,
+        title: 'Secret Computation',
+        description: 'Computing shared secret...',
+        status: 'completed',
+      },
+      { step: 4, title: 'Complete', description: 'Key exchange complete!', status: 'completed' },
     ];
 
     // Simulate step-by-step progress
@@ -377,7 +393,7 @@ export default function CommunicationPage() {
   };
 
   const runLocalVpnSimulation = () => {
-    const phases = [
+    const phases: VPNPhase[] = [
       {
         phase: 'initialization',
         description: 'Initializing VPN connection...',

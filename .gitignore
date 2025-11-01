@@ -11,6 +11,13 @@ out/
 build/
 dist/
 
+# TypeScript
+*.tsbuildinfo
+
+# Large files and caches
+**/*.pack
+**/*.node
+
 # Environment variables
 .env
 .env.local

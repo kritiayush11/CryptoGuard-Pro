@@ -122,18 +122,24 @@ export default function NetworkMonitoringPage() {
 
         const mockConnections: NetworkConnection[] = [
           {
-            local_address: '127.0.0.1:3000',
-            remote_address: '0.0.0.0:0',
-            status: 'LISTEN',
+            local_address: '127.0.0.1',
+            local_port: 3000,
+            remote_address: '0.0.0.0',
+            remote_port: 0,
+            status: ConnectionState.LISTEN,
             pid: 1234,
             process_name: 'node',
+            timestamp: new Date().toISOString(),
           },
           {
-            local_address: '127.0.0.1:8000',
-            remote_address: '0.0.0.0:0',
-            status: 'LISTEN',
+            local_address: '127.0.0.1',
+            local_port: 8000,
+            remote_address: '0.0.0.0',
+            remote_port: 0,
+            status: ConnectionState.LISTEN,
             pid: 5678,
             process_name: 'python',
+            timestamp: new Date().toISOString(),
           },
         ];
 
@@ -145,7 +151,7 @@ export default function NetworkMonitoringPage() {
             duration: 2.5,
             packets_count: 156,
             timestamp: new Date().toISOString(),
-            severity: 'medium',
+            severity: SeverityLevel.MEDIUM,
           },
         ];
 

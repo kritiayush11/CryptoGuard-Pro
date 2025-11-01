@@ -266,22 +266,9 @@ export function TutorialViewer({ moduleId, onComplete, onExit }: TutorialViewerP
                 }
               >
                 <div className="rounded-lg border bg-gray-50 p-4 dark:bg-gray-800">
-                  <LazyComponent
-                    loader={() =>
-                      import('./InteractiveElementRenderer').then((m) => ({
-                        default: m.InteractiveElementRenderer,
-                      }))
-                    }
-                    props={{
-                      element: currentStep.interactive_element,
-                      onComplete: handleInteractiveComplete,
-                    }}
-                    fallback={
-                      <div className="animate-pulse">
-                        <div className="mb-4 h-24 rounded bg-gray-200 dark:bg-gray-700"></div>
-                        <div className="h-8 w-1/3 rounded bg-gray-200 dark:bg-gray-700"></div>
-                      </div>
-                    }
+                  <InteractiveElementRenderer
+                    element={currentStep.interactive_element}
+                    onComplete={handleInteractiveComplete}
                   />
                 </div>
               </ProgressiveLoader>
@@ -299,25 +286,11 @@ export function TutorialViewer({ moduleId, onComplete, onExit }: TutorialViewerP
                 }
               >
                 <div className="rounded-lg border bg-blue-50 p-4 dark:bg-blue-900/20">
-                  <LazyComponent
-                    loader={() =>
-                      import('./QuizRenderer').then((m) => ({ default: m.QuizRenderer }))
-                    }
-                    props={{
-                      quiz: currentStep.quiz,
-                      moduleId: moduleId,
-                      stepId: currentStep.id,
-                      onComplete: handleQuizComplete,
-                    }}
-                    fallback={
-                      <div className="animate-pulse">
-                        <div className="mb-4 h-16 rounded bg-blue-200 dark:bg-blue-800"></div>
-                        <div className="space-y-2">
-                          <div className="h-4 w-3/4 rounded bg-blue-200 dark:bg-blue-800"></div>
-                          <div className="h-4 w-1/2 rounded bg-blue-200 dark:bg-blue-800"></div>
-                        </div>
-                      </div>
-                    }
+                  <QuizRenderer
+                    quiz={currentStep.quiz}
+                    moduleId={moduleId}
+                    stepId={currentStep.id}
+                    onComplete={handleQuizComplete}
                   />
                 </div>
               </ProgressiveLoader>

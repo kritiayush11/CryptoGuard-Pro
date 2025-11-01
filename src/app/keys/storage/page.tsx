@@ -4,9 +4,11 @@ import { useState, useEffect } from 'react';
 import { KeyCard } from '@/components/keys';
 import { Button } from '@/components/ui/button';
 import { Key, Trash2, Download, Upload } from 'lucide-react';
+import { StoredKey, keyService } from '@/lib/services/key.service';
 
 export default function KeyStoragePage() {
-  const [keys, setKeys] = useState<any[]>([]);
+  const [keys, setKeys] = useState<StoredKey[]>([]);
+  const [selectedKeys, setSelectedKeys] = useState<Set<string>>(new Set());
 
   return (
     <div className="container mx-auto px-4 py-6">
@@ -53,7 +55,33 @@ export default function KeyStoragePage() {
             </p>
           </div>
         ) : (
-          keys.map((key, index) => <KeyCard key={index} keyData={key} />)
+          keys.map((key) => (
+            <KeyCard
+              key={key.id}
+              keyData={key}
+              selected={selectedKeys.has(key.id)}
+              onSelect={(selected) => {
+                const newSelected = new Set(selectedKeys);
+                if (selected) {
+                  newSelected.add(key.id);
+                } else {
+                  newSelected.delete(key.id);
+                }
+                setSelectedKeys(newSelected);
+              }}
+              onDeleted={() => {
+                setKeys(keys.filter((k) => k.id !== key.id));
+                setSelectedKeys((prev) => {
+                  const newSelected = new Set(prev);
+                  newSelected.delete(key.id);
+                  return newSelected;
+                });
+              }}
+              onUpdated={(updatedKey) => {
+                setKeys(keys.map((k) => (k.id === updatedKey.id ? updatedKey : k)));
+              }}
+            />
+          ))
         )}
       </div>
     </div>

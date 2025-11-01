@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { StoredKey, keyService, KeyExportOptions } from '@/lib/services/key.service';
 
 interface KeyCardProps {
-  key: StoredKey;
+  keyData: StoredKey;
   selected: boolean;
   onSelect: (selected: boolean) => void;
   onDeleted: () => void;
@@ -14,7 +14,7 @@ interface KeyCardProps {
 }
 
 export const KeyCard: React.FC<KeyCardProps> = ({
-  key,
+  keyData,
   selected,
   onSelect,
   onDeleted,
@@ -24,8 +24,8 @@ export const KeyCard: React.FC<KeyCardProps> = ({
   const [showDetails, setShowDetails] = useState(false);
   const [showKeyMaterial, setShowKeyMaterial] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
-  const [editName, setEditName] = useState(key.name);
-  const [editTags, setEditTags] = useState(key.tags.join(', '));
+  const [editName, setEditName] = useState(keyData.name);
+  const [editTags, setEditTags] = useState(keyData.tags.join(', '));
   const [loading, setLoading] = useState(false);
   const [fullKey, setFullKey] = useState<StoredKey | null>(null);
 
@@ -63,7 +63,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
 
     try {
       setLoading(true);
-      const loadedKey = await keyService.getKey(key.id);
+      const loadedKey = await keyService.getKey(keyData.id);
       setFullKey(loadedKey);
     } catch (error) {
       console.error('Failed to load key material:', error);
@@ -80,14 +80,14 @@ export const KeyCard: React.FC<KeyCardProps> = ({
         includePrivate,
       };
 
-      const exportedKey = await keyService.exportKey(key.id, options);
+      const exportedKey = await keyService.exportKey(keyData.id, options);
 
       // Create download
       const blob = new Blob([exportedKey], { type: 'text/plain' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `${key.name}.${format}`;
+      a.download = `${keyData.name}.${format}`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -104,7 +104,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
     try {
       await navigator.clipboard.writeText(text);
       // You could add a toast notification here
-      process.env.NODE_ENV === "development" && console.log(`${label} copied to clipboard`);
+      process.env.NODE_ENV === 'development' && console.log(`${label} copied to clipboard`);
     } catch (error) {
       console.error('Failed to copy to clipboard:', error);
     }
@@ -113,7 +113,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
   const handleSaveEdit = async () => {
     try {
       setLoading(true);
-      const updatedKey = await keyService.updateKey(key.id, {
+      const updatedKey = await keyService.updateKey(keyData.id, {
         name: editName.trim(),
         tags: editTags
           .split(',')
@@ -132,13 +132,13 @@ export const KeyCard: React.FC<KeyCardProps> = ({
 
   const handleDelete = async () => {
     const confirmed = window.confirm(
-      `Are you sure you want to delete the key "${key.name}"? This action cannot be undone.`
+      `Are you sure you want to delete the key "${keyData.name}"? This action cannot be undone.`
     );
 
     if (confirmed) {
       try {
         setLoading(true);
-        await keyService.deleteKey(key.id);
+        await keyService.deleteKey(keyData.id);
         onDeleted();
       } catch (error) {
         console.error('Failed to delete key:', error);
@@ -150,14 +150,15 @@ export const KeyCard: React.FC<KeyCardProps> = ({
   };
 
   const isExpiringSoon =
-    key.expiresAt && new Date(key.expiresAt).getTime() - Date.now() < 30 * 24 * 60 * 60 * 1000;
+    keyData.expiresAt &&
+    new Date(keyData.expiresAt).getTime() - Date.now() < 30 * 24 * 60 * 60 * 1000;
 
-  const isExpired = key.expiresAt && new Date(key.expiresAt).getTime() < Date.now();
+  const isExpired = keyData.expiresAt && new Date(keyData.expiresAt).getTime() < Date.now();
 
   const needsRotation =
-    key.rotationSchedule?.enabled &&
-    key.rotationSchedule.nextRotation &&
-    new Date(key.rotationSchedule.nextRotation).getTime() < Date.now();
+    keyData.rotationSchedule?.enabled &&
+    keyData.rotationSchedule.nextRotation &&
+    new Date(keyData.rotationSchedule.nextRotation).getTime() < Date.now();
 
   const getStatusColor = (status: string) => {
     switch (status) {
@@ -197,7 +198,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
 
           <div className="flex-1">
             <div className="mb-1 flex items-center gap-2">
-              <span className="text-lg">{getKeyTypeIcon(key.type)}</span>
+              <span className="text-lg">{getKeyTypeIcon(keyData.type)}</span>
               {isEditing ? (
                 <input
                   type="text"
@@ -207,7 +208,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
                   autoFocus
                 />
               ) : (
-                <h3 className="text-lg font-semibold text-foreground">{key.name}</h3>
+                <h3 className="text-lg font-semibold text-foreground">{keyData.name}</h3>
               )}
               {isExpired && <span className="text-sm text-red-500">❌ Expired</span>}
               {isExpiringSoon && !isExpired && (
@@ -217,16 +218,16 @@ export const KeyCard: React.FC<KeyCardProps> = ({
             </div>
 
             <div className="flex items-center gap-4 text-sm text-muted-foreground">
-              <span className={`font-medium ${getAlgorithmColor(key.algorithm)}`}>
-                {key.algorithm}
+              <span className={`font-medium ${getAlgorithmColor(keyData.algorithm)}`}>
+                {keyData.algorithm}
               </span>
-              <span>{key.keySize} bits</span>
-              <span className="capitalize">{key.type}</span>
-              <span className={`font-medium ${getStatusColor(key.status || 'active')}`}>
-                {(key.status || 'active').replace('_', ' ')}
+              <span>{keyData.keySize} bits</span>
+              <span className="capitalize">{keyData.type}</span>
+              <span className={`font-medium ${getStatusColor(keyData.status || 'active')}`}>
+                {(keyData.status || 'active').replace('_', ' ')}
               </span>
-              <span>{formatDate(key.createdAt)}</span>
-              {key.usageCount && <span>Used {key.usageCount} times</span>}
+              <span>{formatDate(keyData.createdAt)}</span>
+              {keyData.usageCount && <span>Used {keyData.usageCount} times</span>}
             </div>
 
             {/* Tags */}
@@ -240,7 +241,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
                   className="crypto-input text-sm"
                 />
               ) : (
-                key.tags.map((tag) => (
+                keyData.tags.map((tag) => (
                   <span
                     key={tag}
                     className="rounded-full bg-muted px-2 py-1 text-xs text-muted-foreground"
@@ -267,8 +268,8 @@ export const KeyCard: React.FC<KeyCardProps> = ({
               <button
                 onClick={() => {
                   setIsEditing(false);
-                  setEditName(key.name);
-                  setEditTags(key.tags.join(', '));
+                  setEditName(keyData.name);
+                  setEditTags(keyData.tags.join(', '));
                 }}
                 className="crypto-button-secondary px-3 py-1 text-sm"
               >
@@ -291,7 +292,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
               </button>
               {onManageLifecycle && (
                 <button
-                  onClick={() => onManageLifecycle(key.id)}
+                  onClick={() => onManageLifecycle(keyData.id)}
                   className="crypto-button-primary px-3 py-1 text-sm"
                 >
                   Manage
@@ -320,18 +321,18 @@ export const KeyCard: React.FC<KeyCardProps> = ({
           {/* Key Information */}
           <div className="grid grid-cols-1 gap-4 text-sm md:grid-cols-2">
             <div>
-              <strong>Key ID:</strong> {key.id}
+              <strong>Key ID:</strong> {keyData.id}
             </div>
             <div>
-              <strong>Usage:</strong> {key.usage.join(', ')}
+              <strong>Usage:</strong> {keyData.usage.join(', ')}
             </div>
-            {key.expiresAt && (
+            {keyData.expiresAt && (
               <div>
-                <strong>Expires:</strong> {formatDate(key.expiresAt)}
+                <strong>Expires:</strong> {formatDate(keyData.expiresAt)}
               </div>
             )}
             <div>
-              <strong>Created:</strong> {formatDate(key.createdAt)}
+              <strong>Created:</strong> {formatDate(keyData.createdAt)}
             </div>
           </div>
 
@@ -341,7 +342,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
             <div className="flex flex-wrap gap-2">
               <button
                 onClick={() => handleExport('pem')}
-                disabled={loading || key.type !== 'asymmetric'}
+                disabled={loading || keyData.type !== 'asymmetric'}
                 className="crypto-button-secondary px-3 py-1 text-sm"
               >
                 Export PEM
@@ -360,7 +361,7 @@ export const KeyCard: React.FC<KeyCardProps> = ({
               >
                 Export Raw
               </button>
-              {key.type === 'asymmetric' && (
+              {keyData.type === 'asymmetric' && (
                 <button
                   onClick={() => handleExport('pem', true)}
                   disabled={loading}
